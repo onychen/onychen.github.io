@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#faf9fc">
+  <meta name="description" content="从主体性、上下文与主动性出发，思考 Personal Agent 的产品设计、分寸感与国内落地的土壤。">
+  <title>「永远多做一步」：关于 Personal Agent 的一点思考 · onychen</title>
+  <link rel="icon" href="../favicon.svg?v=20261205-sakura" type="image/svg+xml">
+  <link rel="stylesheet" href="../style.css?v=20261205-post1">
+  <script src="../script.js" defer></script>
+</head>
+<body class="post-page">
+  <a class="skip" href="#main">跳到正文</a>
+  <div class="page">
+    <header>
+      <a class="wordmark" href="../index.html" aria-label="onychen 首页">onychen<span>.</span></a>
+      <nav aria-label="主导航"><a href="../articles.html" aria-current="page">文章</a><a href="../index.html#about">关于</a><a href="../index.html#contact">联系</a><button class="theme" aria-label="切换深色主题" title="切换主题"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M20.3 15.5A8.8 8.8 0 0 1 8.5 3.7a8.8 8.8 0 1 0 11.8 11.8Z"/></svg></button></nav>
+    </header>
+    <main id="main" class="post-main">
+      <nav class="post-breadcrumb" aria-label="文章位置"><a href="../articles.html">文章</a><span aria-hidden="true">/</span><a href="../articles.html#product">产品</a></nav>
+      <article>
+        <header class="post-heading">
+          <h1>「永远多做一步」：关于 Personal Agent 的一点思考</h1>
+          <p class="post-meta"><span>onychen</span><time datetime="2026-12-05">2026.12.05</time><span>约 8 分钟</span></p>
+        </header>
+        <details class="post-toc"><summary>文章目录</summary><ol><li><a href="#section-1">一、及格线：一个 PA 得先成为「谁」</a></li><li><a href="#section-2">二、惊艳线：先我一步、理解高于能力、读得懂空气</a></li><li><a href="#section-3">三、把「多做一步」做成产品</a></li><li><a href="#section-4">四、但土壤不一样</a></li><li><a href="#section-5">写在最后</a></li></ol></details>
+        <div class="post-body">
+          <blockquote><p>最近读到几段关于 Personal Agent（PA）的讨论，很多观点我很喜欢。整理成一篇短文放在这里，当作阶段性笔记，也留给以后的自己回看。</p></blockquote>
+          <h2 id="section-1">一、及格线：一个 PA 得先成为「谁」</h2>
+          <p>我认为一个合格的 PA 应该具备三个特点。</p>
+          <p><strong>1. 主体性，它知道自己是谁。</strong> 这一点最容易被忽略。一个真正的 PA 应该和我们生活中一个真实的朋友一样：有名字，有性格，有固定的语气，有连贯的做事方式，会设定自己的目标，甚至有自己的电话和邮箱。我曾经给自己的 agent 接入不同的模型，每换一个模型，就像是给 agent 换了一个脾气。为什么？直到看到一篇访谈介绍：Anthropic 非常重视让不同 Claude 模型维持相近的性格，它们可能表达详略程度不同、用词也有差异，但整体听起来还是同一个助手。如果一个产品长期用 Anthropic 生成面向用户的最终回复，突然切到 Kimi，语气就会明显不同，用户会觉得自己的 AI 被换了一个人。</p>
+          <p><strong>2. 上下文，它知道我是谁。</strong> 从连接器中获得足够关于用户的 context，并且有完整的记忆系统，存储并整理上下文。就像一个聪明的秘书，首先有自己的做事方式，然后根据老板的需求实时调整。有意思的是，主体性和上下文会相乘：比如我最近想学西班牙语，PA 知道了这个目标，但严苛的 PA 会每天定点让我打卡，温柔的 PA 会发小作文鼓励，务实的 PA 会给我制作学习小游戏。同一个目标，不同的「人」给出不同的帮助。</p>
+          <p><strong>3. 云电脑。</strong> 7×24 小时持续执行。这里需要注意，这台云电脑需要包含桌面的虚拟机、有完整的 GUI，方便用户在输入密码或者付款时随时介入。Muse 给每个人一台专属云电脑，有浏览器，也有文件系统和终端。</p>
+          <p>现在的 PA 基本都能做到上面三点，那么真正拉开各家差距的是什么？</p>
+          <h2 id="section-2">二、惊艳线：先我一步、理解高于能力、读得懂空气</h2>
+          <p><strong>1. 主动性，先我一步。</strong> 不仅仅是回答用户问什么，而是判断用户可能想要知道什么，给用户提供有价值的信息。比如上文的故事：如果我问 agent「深圳有什么补贴」，查到答案，我会觉得它挺能干；可我只提了搬家，它就知道我可能会漏掉一项补贴，这才是真正的主动性。</p>
+          <p><strong>2. 情感化，理解高于能力。</strong> Instinct 的创始人 Noah Shinn 在访谈里讲过一个原则：先不要关注 Capability（能力），只关注 Understandability（可理解性）。用户有多理解正在发生什么？当他提出这个要求、进行这种交互时，能在多大程度上预测接下来会发生什么？一条消息的作用不只在于文字表达了什么，连消息本身的形状都重要：用户看到它时会有什么感觉？是一大坨文字、必须不断下滑才能找到重点，还是把最重要的信息放在最前面，让用户在前 30% 就理解核心，再自行决定要不要继续读？人们扫读大段文字时，可能会读第一行的 80%、第二行的 50%，然后一路递减，视觉上像一面旗，这些都应该被纳入设计。既然用户的注意力主要停留在前两行、尤其是每行开头，那么应该如何组织消息，尽量减少阅读疲劳和认知负担？再比如 Muse 写给我的那封信，实现并不难，但是做了「extra mile」让用户体会到共情，这是非常细腻的设计。</p>
+          <p><strong>3. 分寸感，读懂言外之意。</strong> 扎克伯格在采访里说，他们把「分寸感」当作个人超级智能需要专门训练的能力。你的 Muse 会知道很多关于你的事，还要到外部世界替你办事，却不能随意透露敏感信息。比如你有过敏症或者怀孕了，去订餐厅时不一定想透露自己怀孕，但可能想找一家无酒精鸡尾酒好喝的地方。Agent 要帮你达成目标，同时不暴露不必要的个人信息；它还得自己判断什么敏感，不能每一步都来问你。我认为这是创业公司能够超越大厂的一个潜在机会：基于基座模型，使用人类社会的复杂微妙场景的数据进行后训练，提升 agent「读空气」的情商。</p>
+          <h2 id="section-3">三、把「多做一步」做成产品</h2>
+          <p>一句话总结 Muse 的设计哲学，我觉得是「extra mile」——永远多做一步。如何在产品设计层面实现这种主动性？可以总结成四个场景：</p>
+          <ol><li><strong>定时任务</strong>：比如早晚报。</li><li><strong>日程触发</strong>：关联日历，根据日程给用户做推送，比如航班提醒、周会准备。</li><li><strong>事件触发</strong>：基于用户记忆，搜索用户可能想知道的相关信息，比如前文提到的「人才补贴」。</li><li><strong>任务触发</strong>：长程任务的实时汇报，比如让 Muse 整理几千封邮件，ta 会时不时给我报告下进展。</li></ol>
+          <p>除了主动给我发消息，我很喜欢的一个功能是「点子」：它会根据我的 context 帮我生成适合我跑的一些任务，就像一个非常聪明的实习生，永远把这个事情往前推进一步。</p>
+          <p>我觉得这是一种非常值得学习的产品思路，我给它起名叫<strong>渐进式披露</strong>：不是一上来像 hao123 一样给用户一大堆选择，而是先让用户低成本地提供一些 context，比如连上日历、输入邮箱，然后基于这些 context 给用户推荐千人千面的功能，从而获取更多的上下文，实现正向飞轮。这个可能就是 PA 真正的壁垒所在。</p>
+          <h2 id="section-4">四、但土壤不一样</h2>
+          <p>那么，Copy 一个 Muse 是正确选择吗？从收益上看，哪怕是如此成功的 Muse，现金流也是负的，等于多一个用户就多一份亏损；但对于大厂来说，或许他们不是从产品上赚钱，是从资本市场上赚钱。</p>
+          <p>更根本的是土壤差异。有个说法很戳人：Muse 之所以能把这套故事讲通，是因为北美落后的互联网基建和割裂的生态，得以让充当管家的个人 Agent 有了用武之地。如果想订个周末的短途旅行，得打开航空公司简陋的网页，再跳转到难用的酒店官网，最后还得一步步输入冗长的信用卡信息；等个 40 分钟的客服电话、在不同网站之间反复填表、跟航空公司扯皮退票，这些破事花钱请个 AI 去干都愿意。让 AI 替自己跨越这堆恶心的数字废墟去把事办成，是极其强烈的痛点。</p>
+          <p>而国内，点外卖、订机票、挂号、交罚款这些日常操作，动几下手指就能解决，何必跟 AI 去多费口舌？这种行为的荒诞感约等于：你手里明明攥着点评的实时排队取号系统，却非要让 AI 去拨通一个可能根本没人愿意搭理的座机号码。北美的中产爱不释手，是因为他们的时间真的在以一种肉眼可见的方式被浪费；国内绝大多数用户压根就没有把琐碎的日常事务外包给 AI 的迫切需求。</p>
+          <p>有意思的是另一层「割裂」：用户侧的操作流程太成熟完备，供给与数据侧却高墙林立——连腾讯内部，微信跟元宝都难以打通，更何况是各个大厂之间剑拔弩张的生态格局。所以我认为 PA 在国内很难真正地落地生根：一边不需要 Agent 代劳，一边又不给 Agent 打通，如果忽略两边土壤的差异硬往 Muse 的模子里塞，最后只会长成一个四不像。</p>
+          <p>还有一点，国内用户未必需要省时间。红果的成功证明了国内用户有大把大把的闲暇时间，他们更需要的，或许是在信息过载和选择疲劳中抽离出来的自我控制——当然，如果这样讲故事，资本自然不会买单。</p>
+          <h2 id="section-5">写在最后</h2>
+          <p>把这些观点串起来，最打动我的其实不是「Agent 能做什么」，而是两个词：<strong>extra mile</strong> 和<strong>分寸感</strong>。前者是能力上永远多做一步，后者是知道哪一步不该做。而能不能长出这两样东西，可能不取决于模型有多强，而在于它是否真的是「一个人」、是否真的懂我，以及脚下的土壤允许它走多远。</p>
+          <p>留几个问题给以后的自己：</p>
+          <ul><li>当模型可以随时替换，一个 PA 的「性格」应该由哪一层来保证？</li><li>渐进式披露的飞轮，起点该选哪个成本最低、又最有用的 context？</li><li>如果国内真正的需求不是省时间，而是自我控制，那 PA 应该长成什么样？</li></ul>
+        </div>
+      </article>
+      <div class="post-end"><span>感谢读到这里。</span><a href="../articles.html#product">返回产品文章</a></div>
+    </main>
+    <footer><span>© 2026 onychen</span><span><span lang="ja">小さな日々を、大切に。</span></span><a href="#main">回到顶部</a></footer>
+  </div>
+</body>
+</html>
