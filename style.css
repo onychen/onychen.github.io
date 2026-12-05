@@ -8,14 +8,21 @@
 @media(max-width:360px){h1{font-size:40px}.hero-actions{gap:22px}.eyebrow{font-size:10px;gap:8px}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.button{transition:none}}
 
-/* A small paper note pinned to the about section. */
-.about-body{position:relative;min-width:0;margin:8px 3px 12px;padding:42px 38px 32px;background:linear-gradient(145deg,#fffdf5,#fcf7e9);border:1px solid #e9e0cd;border-radius:2px 2px 12px 2px;box-shadow:1px 3px 5px #65574708,5px 13px 24px -13px #65574735;transform:rotate(-1deg)}
-.about-body::before{content:"";position:absolute;left:50%;top:-14px;width:108px;height:29px;transform:translateX(-50%) rotate(-4deg);background:#dcb6c3a6;border-left:1px dashed #bd9ba94d;border-right:1px dashed #bd9ba94d;box-shadow:0 1px 2px #7657660a;pointer-events:none}
-.about-body::after{content:"";position:absolute;right:0;bottom:0;width:17px;height:17px;background:linear-gradient(135deg,#e8decb 49%,#faf9fc 51%);border-radius:0 0 10px 0;pointer-events:none}
-.about-body h2{font-size:26px}
-.about-body .notes span{border-color:#e1d7c5}
-[data-theme="dark"] .about-body{background:linear-gradient(145deg,#35313a,#302d35);border-color:#49414b;box-shadow:1px 3px 6px #00000016,5px 13px 24px -13px #00000070}
-[data-theme="dark"] .about-body::before{background:#ba8ea187;border-color:#d7a8bd33}
-[data-theme="dark"] .about-body::after{background:linear-gradient(135deg,#4d424c 49%,#222029 51%)}
-[data-theme="dark"] .about-body .notes span{border-color:#514650}
-@media(max-width:760px){.about-body{margin:13px 4px 10px;padding:36px 24px 28px;transform:rotate(-.6deg)}.about-body h2{font-size:24px}.about-body::before{width:92px;height:26px;top:-12px}}
+/* Paper note adapted from Ephemera Sticky Note (MIT, KerrShift).
+   Source: https://ephemera.kerrshift.com/components/sticky-note
+   License: third-party/ephemera-LICENSE.txt */
+.about-body{position:relative;isolation:isolate;min-width:0;margin:10px 4px 20px;transform:rotate(-1.3deg)}
+.paper-note-shadow{position:absolute;bottom:7px;right:9px;width:48%;height:30%;z-index:-1;box-shadow:8px 12px 14px #443c302e;transform:rotate(4deg) skewX(8deg);pointer-events:none}
+.paper-note-surface{position:relative;isolation:isolate;padding:42px 38px 34px;background:linear-gradient(180deg,#eae0ad 0%,#fff7d3 13%,#fff7d3 70%,#fffbea 100%);border-radius:0 0 38px 2px / 0 0 7px 2px;box-shadow:0 1px 2px #443b2e1f,0 4px 8px -2px #443b2e24;color:#494337}
+.paper-note-surface::before{content:"";position:absolute;inset:0;border-radius:inherit;pointer-events:none;opacity:.13;mix-blend-mode:multiply;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 180 180'%3E%3Cfilter id='paper'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.72' numOctaves='3' stitchTiles='stitch'/%3E%3CfeColorMatrix type='saturate' values='0'/%3E%3C/filter%3E%3Cpath fill='%23808080' filter='url(%23paper)' d='M0 0h180v180H0z'/%3E%3C/svg%3E");background-size:180px 180px}
+.paper-note-tape{position:absolute;left:50%;top:0;width:38%;max-width:156px;height:34px;transform:translate(-50%,-50%) rotate(-4deg);background:linear-gradient(180deg,#e4d9c2c4,#d8cbb0a8);mask:conic-gradient(from 45deg at left,#0000,#000 1deg 89deg,#0000 90deg) left / 51% 6px repeat-y,conic-gradient(from -135deg at right,#0000,#000 1deg 89deg,#0000 90deg) right / 51% 6px repeat-y;-webkit-mask:conic-gradient(from 45deg at left,#0000,#000 1deg 89deg,#0000 90deg) left / 51% 6px repeat-y,conic-gradient(from -135deg at right,#0000,#000 1deg 89deg,#0000 90deg) right / 51% 6px repeat-y;pointer-events:none}
+.paper-note-surface h2{font-size:26px}
+.paper-note-surface p{color:#716957}
+.paper-note-surface .notes{gap:18px;border-top:1px solid #b6a77b40;padding-top:18px;margin-top:26px}
+.paper-note-surface .notes span{border:0;border-radius:0;padding:0;font-family:var(--serif);font-size:14px;letter-spacing:1px;color:#7c7059}
+[data-theme="dark"] .paper-note-surface{background:linear-gradient(180deg,#514934 0%,#655c43 13%,#655c43 70%,#70664b 100%);color:#f7f0d9;box-shadow:0 1px 2px #0003,0 4px 8px -2px #0005}
+[data-theme="dark"] .paper-note-surface p,[data-theme="dark"] .paper-note-surface .notes span{color:#dfd5b9}
+[data-theme="dark"] .paper-note-surface .notes{border-color:#bdb29444}
+[data-theme="dark"] .paper-note-tape{background:linear-gradient(180deg,#c6bca294,#b8aa8a87)}
+[data-theme="dark"] .paper-note-shadow{box-shadow:8px 12px 14px #0006}
+@media(max-width:760px){.about-body{margin:18px 5px 18px;transform:rotate(-.7deg)}.paper-note-surface{padding:36px 24px 28px}.paper-note-surface h2{font-size:24px}.paper-note-tape{height:30px;width:40%}}
