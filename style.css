@@ -7,22 +7,3 @@
 @media(max-width:620px){.hero{grid-template-columns:1fr;gap:46px;padding-top:48px}.hero-copy .eyebrow{margin-bottom:23px}h1{font-size:46px}.intro{font-size:16px}.art{width:calc(100% - 12px);max-width:340px;justify-self:center}.art figcaption{font-size:11px}.contact{align-items:flex-start;flex-direction:column;gap:25px}h2{font-size:26px}.section{scroll-margin-top:5px}nav{gap:21px}}
 @media(max-width:360px){h1{font-size:40px}.hero-actions{gap:22px}.eyebrow{font-size:10px;gap:8px}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.button{transition:none}}
-
-/* Paper note adapted from Ephemera Sticky Note (MIT, KerrShift).
-   Source: https://ephemera.kerrshift.com/components/sticky-note
-   License: third-party/ephemera-LICENSE.txt */
-.about-body{position:relative;isolation:isolate;min-width:0;margin:10px 4px 20px;transform:rotate(-1.3deg)}
-.paper-note-shadow{position:absolute;bottom:7px;right:9px;width:48%;height:30%;z-index:-1;box-shadow:8px 12px 14px #443c302e;transform:rotate(4deg) skewX(8deg);pointer-events:none}
-.paper-note-surface{position:relative;isolation:isolate;padding:42px 38px 34px;background:linear-gradient(180deg,#eae0ad 0%,#fff7d3 13%,#fff7d3 70%,#fffbea 100%);border-radius:0 0 38px 2px / 0 0 7px 2px;box-shadow:0 1px 2px #443b2e1f,0 4px 8px -2px #443b2e24;color:#494337}
-.paper-note-surface::before{content:"";position:absolute;inset:0;border-radius:inherit;pointer-events:none;opacity:.13;mix-blend-mode:multiply;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 180 180'%3E%3Cfilter id='paper'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.72' numOctaves='3' stitchTiles='stitch'/%3E%3CfeColorMatrix type='saturate' values='0'/%3E%3C/filter%3E%3Cpath fill='%23808080' filter='url(%23paper)' d='M0 0h180v180H0z'/%3E%3C/svg%3E");background-size:180px 180px}
-.paper-note-tape{position:absolute;left:50%;top:0;width:38%;max-width:156px;height:34px;transform:translate(-50%,-50%) rotate(-4deg);background:linear-gradient(180deg,#e4d9c2c4,#d8cbb0a8);mask:conic-gradient(from 45deg at left,#0000,#000 1deg 89deg,#0000 90deg) left / 51% 6px repeat-y,conic-gradient(from -135deg at right,#0000,#000 1deg 89deg,#0000 90deg) right / 51% 6px repeat-y;-webkit-mask:conic-gradient(from 45deg at left,#0000,#000 1deg 89deg,#0000 90deg) left / 51% 6px repeat-y,conic-gradient(from -135deg at right,#0000,#000 1deg 89deg,#0000 90deg) right / 51% 6px repeat-y;pointer-events:none}
-.paper-note-surface h2{font-size:26px}
-.paper-note-surface p{color:#716957}
-.paper-note-surface .notes{gap:18px;border-top:1px solid #b6a77b40;padding-top:18px;margin-top:26px}
-.paper-note-surface .notes span{border:0;border-radius:0;padding:0;font-family:var(--serif);font-size:14px;letter-spacing:1px;color:#7c7059}
-[data-theme="dark"] .paper-note-surface{background:linear-gradient(180deg,#514934 0%,#655c43 13%,#655c43 70%,#70664b 100%);color:#f7f0d9;box-shadow:0 1px 2px #0003,0 4px 8px -2px #0005}
-[data-theme="dark"] .paper-note-surface p,[data-theme="dark"] .paper-note-surface .notes span{color:#dfd5b9}
-[data-theme="dark"] .paper-note-surface .notes{border-color:#bdb29444}
-[data-theme="dark"] .paper-note-tape{background:linear-gradient(180deg,#c6bca294,#b8aa8a87)}
-[data-theme="dark"] .paper-note-shadow{box-shadow:8px 12px 14px #0006}
-@media(max-width:760px){.about-body{margin:18px 5px 18px;transform:rotate(-.7deg)}.paper-note-surface{padding:36px 24px 28px}.paper-note-surface h2{font-size:24px}.paper-note-tape{height:30px;width:40%}}
