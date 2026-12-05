@@ -7,3 +7,15 @@
 @media(max-width:620px){.hero{grid-template-columns:1fr;gap:46px;padding-top:48px}.hero-copy .eyebrow{margin-bottom:23px}h1{font-size:46px}.intro{font-size:16px}.art{width:calc(100% - 12px);max-width:340px;justify-self:center}.art figcaption{font-size:11px}.contact{align-items:flex-start;flex-direction:column;gap:25px}h2{font-size:26px}.section{scroll-margin-top:5px}nav{gap:21px}}
 @media(max-width:360px){h1{font-size:40px}.hero-actions{gap:22px}.eyebrow{font-size:10px;gap:8px}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.button{transition:none}}
+
+/* A small paper note pinned to the about section. */
+.about-body{position:relative;min-width:0;margin:8px 3px 12px;padding:42px 38px 32px;background:linear-gradient(145deg,#fffdf5,#fcf7e9);border:1px solid #e9e0cd;border-radius:2px 2px 12px 2px;box-shadow:1px 3px 5px #65574708,5px 13px 24px -13px #65574735;transform:rotate(-1deg)}
+.about-body::before{content:"";position:absolute;left:50%;top:-14px;width:108px;height:29px;transform:translateX(-50%) rotate(-4deg);background:#dcb6c3a6;border-left:1px dashed #bd9ba94d;border-right:1px dashed #bd9ba94d;box-shadow:0 1px 2px #7657660a;pointer-events:none}
+.about-body::after{content:"";position:absolute;right:0;bottom:0;width:17px;height:17px;background:linear-gradient(135deg,#e8decb 49%,#faf9fc 51%);border-radius:0 0 10px 0;pointer-events:none}
+.about-body h2{font-size:26px}
+.about-body .notes span{border-color:#e1d7c5}
+[data-theme="dark"] .about-body{background:linear-gradient(145deg,#35313a,#302d35);border-color:#49414b;box-shadow:1px 3px 6px #00000016,5px 13px 24px -13px #00000070}
+[data-theme="dark"] .about-body::before{background:#ba8ea187;border-color:#d7a8bd33}
+[data-theme="dark"] .about-body::after{background:linear-gradient(135deg,#4d424c 49%,#222029 51%)}
+[data-theme="dark"] .about-body .notes span{border-color:#514650}
+@media(max-width:760px){.about-body{margin:13px 4px 10px;padding:36px 24px 28px;transform:rotate(-.6deg)}.about-body h2{font-size:24px}.about-body::before{width:92px;height:26px;top:-12px}}
