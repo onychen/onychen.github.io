@@ -3,54 +3,87 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="theme-color" content="#faf9fc">
+  <meta name="theme-color" content="#f7f5f0">
   <meta name="description" content="onychen 的文章，关于产品、技术与人生的记录。">
   <title>文章 · onychen</title>
-  <link rel="icon" href="./favicon.svg?v=20261205-sakura" type="image/svg+xml">
-  <link rel="stylesheet" href="./style.css?v=20261205-post1">
+  <link rel="icon" href="./favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="./style.css">
+  <script>
+    try {
+      var saved = localStorage.getItem('onychen-theme');
+      var dark = saved ? saved === 'dark' : matchMedia('(prefers-color-scheme: dark)').matches;
+      if (dark) {
+        document.documentElement.dataset.theme = 'dark';
+        document.querySelector('meta[name="theme-color"]').content = '#1b1a18';
+      }
+    } catch (e) {}
+  </script>
   <script src="./script.js" defer></script>
   <script src="./articles.js" defer></script>
 </head>
-<body class="articles-page">
+<body>
   <a class="skip" href="#main">跳到正文</a>
   <div class="page">
-    <header>
-      <a class="wordmark" href="./index.html" aria-label="onychen 首页">onychen<span>.</span></a>
-      <nav aria-label="主导航"><a href="./articles.html" aria-current="page">文章</a><a href="./index.html#about">关于</a><a href="./index.html#contact">联系</a><button class="theme" aria-label="切换深色主题" title="切换主题"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M20.3 15.5A8.8 8.8 0 0 1 8.5 3.7a8.8 8.8 0 1 0 11.8 11.8Z"/></svg></button></nav>
+    <header class="site-header">
+      <a class="wordmark" href="./index.html" aria-label="onychen 首页">onychen<i>.</i></a>
+      <nav class="nav" aria-label="主导航">
+        <a href="./articles.html" aria-current="page">文章</a>
+        <a href="./index.html#about">关于</a>
+        <a href="./index.html#contact">联系</a>
+        <button class="theme-toggle" type="button" aria-label="切换深色主题">
+          <svg class="moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4" aria-hidden="true"><path d="M20.3 15.5A8.8 8.8 0 0 1 8.5 3.7a8.8 8.8 0 1 0 11.8 11.8Z"/></svg>
+          <svg class="sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4" aria-hidden="true"><circle cx="12" cy="12" r="4.2"/><path d="M12 2.5v2.2M12 19.3v2.2M2.5 12h2.2M19.3 12h2.2M5.3 5.3l1.6 1.6M17.1 17.1l1.6 1.6M5.3 18.7l1.6-1.6M17.1 6.9l1.6-1.6"/></svg>
+        </button>
+      </nav>
     </header>
+
     <main id="main" class="articles-main">
-      <div class="articles-intro">
-        <p class="eyebrow"><span lang="ja">書きとめる</span><span class="eyebrow-divider"></span>NOTES &amp; ESSAYS</p>
+      <div class="page-head">
         <h1>文章</h1>
-        <p class="articles-description">关于产品的观察、技术的探索，和生活里的思考。</p>
+        <p>关于产品的观察、技术的探索，和生活里的思考。</p>
       </div>
-      <div class="category-tabs" role="tablist" aria-label="文章分类">
+
+      <div class="tabs" role="tablist" aria-label="文章分类">
         <button type="button" role="tab" id="tab-product" aria-controls="panel-product" aria-selected="true" tabindex="0" data-category="product">产品</button>
         <button type="button" role="tab" id="tab-tech" aria-controls="panel-tech" aria-selected="false" tabindex="-1" data-category="tech">技术</button>
         <button type="button" role="tab" id="tab-life" aria-controls="panel-life" aria-selected="false" tabindex="-1" data-category="life">人生</button>
       </div>
-      <section class="category-panel" role="tabpanel" id="panel-product" aria-labelledby="tab-product" tabindex="0">
-        <div class="category-intro"><p>从需求出发，记录产品与体验。</p><span>1 篇</span></div>
-        <div class="article-list">
-          <article class="article-row"><a class="article-entry" href="./posts/personal-agent-notes.html">
-            <p class="article-meta"><time datetime="2026-12-05">2026.12.05</time><span>约 8 分钟</span></p>
-            <h2 class="article-title">「永远多做一步」：关于 Personal Agent 的一点思考</h2>
-            <p class="article-summary">从主体性、上下文与主动性出发，思考 Personal Agent 的产品设计、分寸感与国内落地的土壤。</p>
-            <span class="article-read">阅读全文</span>
-          </a></article>
+
+      <section class="panel" role="tabpanel" id="panel-product" aria-labelledby="tab-product" tabindex="0">
+        <div class="panel-intro"><p>从需求出发，记录产品与体验。</p><span>1 篇</span></div>
+        <ul class="post-list">
+          <li>
+            <a class="post-card" href="./posts/personal-agent-notes.html">
+              <p class="post-meta"><time datetime="2026-12-05">2026.12.05</time><span>约 8 分钟</span></p>
+              <h2>「永远多做一步」：关于 Personal Agent 的一点思考</h2>
+              <p class="summary">从主体性、上下文与主动性出发，思考 Personal Agent 的产品设计、分寸感与国内落地的土壤。</p>
+            </a>
+          </li>
+        </ul>
+      </section>
+
+      <section class="panel" role="tabpanel" id="panel-tech" aria-labelledby="tab-tech" tabindex="0" hidden>
+        <div class="panel-intro"><p>在探索和实践里，把问题想明白。</p><span>0 篇</span></div>
+        <div class="empty">
+          <p class="empty-title">探索还在继续。</p>
+          <p>第一篇技术文章，会在这里与你见面。</p>
         </div>
       </section>
-      <section class="category-panel" role="tabpanel" id="panel-tech" aria-labelledby="tab-tech" tabindex="0" hidden>
-        <div class="category-intro"><p>在探索和实践里，把问题想明白。</p><span>0 篇</span></div>
-        <div class="articles-empty"><p class="empty-title">探索还在继续。</p><p>第一篇技术文章，会在这里与你见面。</p></div>
-      </section>
-      <section class="category-panel" role="tabpanel" id="panel-life" aria-labelledby="tab-life" tabindex="0" hidden>
-        <div class="category-intro"><p>关于日常、成长，和那些细小的感受。</p><span>0 篇</span></div>
-        <div class="articles-empty"><p class="empty-title">日子慢慢，文字也慢慢。</p><p>第一篇人生随笔，会在这里与你见面。</p></div>
+
+      <section class="panel" role="tabpanel" id="panel-life" aria-labelledby="tab-life" tabindex="0" hidden>
+        <div class="panel-intro"><p>关于日常、成长，和那些细小的感受。</p><span>0 篇</span></div>
+        <div class="empty">
+          <p class="empty-title">日子慢慢，文字也慢慢。</p>
+          <p>第一篇人生随笔，会在这里与你见面。</p>
+        </div>
       </section>
     </main>
-    <footer><span>© 2026 onychen</span><span><span lang="ja">小さな日々を、大切に。</span></span><a href="#main">回到顶部</a></footer>
+
+    <footer class="site-footer">
+      <span>© 2026 onychen</span>
+      <span lang="ja">小さな日々を、大切に。</span>
+      <a href="#main">回到顶部 ↑</a>
+    </footer>
   </div>
 </body>
 </html>
-

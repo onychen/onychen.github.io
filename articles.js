@@ -1,35 +1,35 @@
-const articleTabs = Array.from(document.querySelectorAll('[role="tab"][data-category]'));
-const articlePanels = Array.from(document.querySelectorAll('[role="tabpanel"]'));
+// 文章分类 Tab：点击、键盘左右方向键、URL hash（#product / #tech / #life）都能切换。
+const tabs = Array.from(document.querySelectorAll('[role="tab"][data-category]'));
+const panels = Array.from(document.querySelectorAll('[role="tabpanel"]'));
+
 function selectCategory(category, updateUrl = false) {
-  const selected = articleTabs.find(tab => tab.dataset.category === category) || articleTabs[0];
-  for (const tab of articleTabs) {
+  const selected = tabs.find(tab => tab.dataset.category === category) || tabs[0];
+  for (const tab of tabs) {
     const active = tab === selected;
     tab.setAttribute('aria-selected', String(active));
     tab.tabIndex = active ? 0 : -1;
   }
-  for (const panel of articlePanels) {
+  for (const panel of panels) {
     panel.hidden = panel.id !== selected.getAttribute('aria-controls');
   }
   if (updateUrl) history.replaceState(null, '', '#' + selected.dataset.category);
 }
-for (const tab of articleTabs) {
+
+for (const tab of tabs) {
   tab.addEventListener('click', () => selectCategory(tab.dataset.category, true));
   tab.addEventListener('keydown', event => {
-    const index = articleTabs.indexOf(tab);
+    const index = tabs.indexOf(tab);
     let next;
-    if (event.key === 'ArrowRight') next = (index + 1) % articleTabs.length;
-    if (event.key === 'ArrowLeft') next = (index - 1 + articleTabs.length) % articleTabs.length;
+    if (event.key === 'ArrowRight') next = (index + 1) % tabs.length;
+    if (event.key === 'ArrowLeft') next = (index - 1 + tabs.length) % tabs.length;
     if (event.key === 'Home') next = 0;
-    if (event.key === 'End') next = articleTabs.length - 1;
+    if (event.key === 'End') next = tabs.length - 1;
     if (next === undefined) return;
     event.preventDefault();
-    selectCategory(articleTabs[next].dataset.category, true);
-    articleTabs[next].focus();
+    selectCategory(tabs[next].dataset.category, true);
+    tabs[next].focus();
   });
 }
-window.addEventListener('hashchange', () => {
-  const category = location.hash.slice(1);
-  if (articleTabs.some(tab => tab.dataset.category === category)) selectCategory(category);
-});
-selectCategory(location.hash.slice(1));
 
+window.addEventListener('hashchange', () => selectCategory(location.hash.slice(1)));
+selectCategory(location.hash.slice(1));
