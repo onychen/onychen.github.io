@@ -60,3 +60,7 @@ nav a[aria-current="page"]{color:var(--accent)}
 .post-end a{color:var(--accent)}
 .post-end a:hover{text-decoration:underline;text-underline-offset:4px}
 @media(max-width:620px){.article-title{font-size:23px}.article-entry{padding-top:25px}.post-main{padding:28px 0 42px}.post-heading{padding:26px 0}.post-heading h1{font-size:28px;line-height:1.7}.post-meta{font-size:13px;gap:15px}.post-body{font-size:16px;line-height:2.05}.post-body h2{font-size:23px;margin-top:40px}.post-body blockquote{padding-left:16px}.post-end{gap:16px;font-size:13px}}
+
+
+
+

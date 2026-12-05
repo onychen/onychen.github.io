@@ -32,3 +32,4 @@ window.addEventListener('hashchange', () => {
   if (articleTabs.some(tab => tab.dataset.category === category)) selectCategory(category);
 });
 selectCategory(location.hash.slice(1));
+
